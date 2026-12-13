@@ -20,7 +20,7 @@ const FACIT = {
   koppartrad: 'ja', jarspik: 'ja', aluminiumfolie: 'ja', mynt: 'ja', blyertspenna: 'ja',
   saltvatten: 'ja', gummisnodd: 'nej', glas: 'nej', trapinne: 'nej', plastsked: 'nej',
   citron: 'surt', attika: 'surt', apelsin: 'surt', filmjolk: 'surt',
-  bakpulver_ph: 'basiskt', tval: 'basiskt', diskmedel: 'basiskt', tandkram: 'basiskt'
+  bakpulver_ph: 'basiskt', tval: 'basiskt', sapa: 'basiskt', tandkram: 'basiskt'
 };
 const FACIT_TEST = {
   salt: 'loslig', socker: 'loslig', sand: 'loslig', grus: 'loslig', mjol: 'loslig', olja: 'loslig',
@@ -29,7 +29,7 @@ const FACIT_TEST = {
   blyertspenna: 'leder', saltvatten: 'leder', gummisnodd: 'leder', glas: 'leder',
   trapinne: 'leder', plastsked: 'leder',
   citron: 'ph', attika: 'ph', apelsin: 'ph', filmjolk: 'ph', bakpulver_ph: 'ph',
-  tval: 'ph', diskmedel: 'ph', tandkram: 'ph'
+  tval: 'ph', sapa: 'ph', tandkram: 'ph'
 };
 
 const sedda = new Set(), namn = new Set();

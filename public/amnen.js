@@ -82,7 +82,7 @@
     { id: 'gummisnodd', namn: 'gummisnodd', form: 'snodd', farg: '#c9584f', test: 'leder', svar: 'nej',
       fakta: 'Gummi leder inte ström. Lampan förblir släckt.' },
     { id: 'glas', namn: 'glas', form: 'glas', farg: '#d8e8ee', test: 'leder', svar: 'nej',
-      fakta: 'Glas leder inte ström. Det är därför glaset kan hålla en lampa.' },
+      fakta: 'Glas leder inte ström. Lampan lyser inte.' },
     { id: 'trapinne', namn: 'träpinne', form: 'pinne', farg: '#b98a55', test: 'leder', svar: 'nej',
       fakta: 'Torrt trä leder inte ström. Lampan lyser inte.' },
     { id: 'plastsked', namn: 'plastsked', form: 'sked', farg: '#dfe6ea', test: 'leder', svar: 'nej',
@@ -94,17 +94,17 @@
     { id: 'attika', namn: 'ättika', form: 'flaska2', farg: '#cfe3d8', test: 'ph', svar: 'surt',
       fakta: 'Ättika är ättiksyra utspädd i vatten. pH-papperet blir rött: ättika är sur.' },
     { id: 'apelsin', namn: 'apelsin', form: 'frukt', farg: '#f0a13c', test: 'ph', svar: 'surt',
-      fakta: 'Apelsin innehåller askorbinsyra. pH-papperet blir rött: apelsin är sur.' },
+      fakta: 'Apelsin innehåller citronsyra. pH-papperet blir rött: apelsin är sur.' },
     { id: 'filmjolk', namn: 'filmjölk', form: 'kartong', farg: '#f4f1e6', test: 'ph', svar: 'surt',
       fakta: 'Filmjölk är svagt sur, för att mjölksyrebakterier har bildat syra.' },
     { id: 'bakpulver_ph', namn: 'bakpulver', form: 'pase_liten', farg: '#efe6d2', test: 'ph', svar: 'basiskt',
       fakta: 'Bakpulver i vatten blir basiskt. pH-papperet blir blått.' },
     { id: 'tval', namn: 'tvål', form: 'tval', farg: '#f0d9e2', test: 'ph', svar: 'basiskt',
-      fakta: 'Tvål är basisk. Därför känns den hal och halkig mellan fingrarna.' },
-    { id: 'diskmedel', namn: 'diskmedel', form: 'flaska2', farg: '#7fbfae', test: 'ph', svar: 'basiskt',
-      fakta: 'Diskmedel är basiskt. pH-papperet blir blått.' },
+      fakta: 'Tvål är basisk. Baser känns hala mellan fingrarna.' },
+    { id: 'sapa', namn: 'såpa', form: 'flaska2', farg: '#e3c46b', test: 'ph', svar: 'basiskt',
+      fakta: 'Såpa är basisk. pH-papperet blir blått.' },
     { id: 'tandkram', namn: 'tandkräm', form: 'tub', farg: '#eef2f4', test: 'ph', svar: 'basiskt',
-      fakta: 'Tandkräm är svagt basisk. Basen hjälper till att skydda tänderna.' }
+      fakta: 'Tandkräm är oftast svagt basisk. pH-papperet blir lite blått.' }
   ];
 
   var NIVAAER = [
@@ -114,7 +114,7 @@
       urval: ['koppartrad', 'jarspik', 'aluminiumfolie', 'mynt', 'blyertspenna', 'saltvatten',
               'gummisnodd', 'glas', 'trapinne', 'plastsked'] },
     { namn: 'Surt eller basiskt?', test: 'ph', antal: 6,
-      urval: ['citron', 'attika', 'apelsin', 'filmjolk', 'bakpulver_ph', 'tval', 'diskmedel', 'tandkram'] },
+      urval: ['citron', 'attika', 'apelsin', 'filmjolk', 'bakpulver_ph', 'tval', 'sapa', 'tandkram'] },
     { namn: 'Blandat – läs provet!', test: 'blandat', antal: 8,
       urval: ['salt', 'sand', 'koppartrad', 'gummisnodd', 'citron', 'tval', 'saltvatten', 'glas',
               'olja', 'tandkram', 'mynt', 'filmjolk'] }
